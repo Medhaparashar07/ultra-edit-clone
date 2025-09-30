@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .logo img {
+            width: 164px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: "Segoe UI";
+        }
+
+        .right ul {
+            display: flex;
+            gap: 34px;
+        }
+
+        .right ul li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .right ul li span {
+            padding: 0 5px;
+        }
+
+        .inline {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 90px;
+            font-size: 50px;
+            font-size: bold;
+
+        }
+
+        .inline2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            font-size: larger;
+        }
+
+        .badabox {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .box {
+            border-radius: 5px;
+            background-color: skyblue;
+            padding: 10px 20px;
+            font-weight: bold;
+            border: 2px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .download {
+            display: flex;
+            font-family: sans-serif;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .small {
+            font-size: 12px;
+        }
+
+        .download {
+            margin-left: 300px;
+            margin-top: 50px;
+
+        }
+
+        .small {
+            font-size: small;
+        }
+
+        .larger {
+            font-size: larger;
+        }
+   /*      .box1{
+            background-color: rgb(182, 182, 246);
+        border-radius: 5px;
+            width: 220px;
+            height: 180px;
+ justify-content: center;
+ align-items: center;
+
+        }
+        .headline1{
+            align-items: center;
+            
+                } */
+
+
+
+   .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:12px;
+}
+
+.item {
+    padding: 23px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.item-lang{
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 36px;
+}
+
+.btn {
+    background: #00b6d1;
+    padding: 14px 16px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Dark-logo.png" alt="">
+            </div>
+            <div class="right">
+                <ul>
+                    <li><span>Products </span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </li>
+                    <li><span>Pricing </span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </li>
+                    <li><span>Resources </span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </li>
+                    <li><span>About Us </span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                                stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </li>
+                    <li>
+                        <img src="https://www.ultraedit.com/wp-content/themes/Divi_Child/img/Lang.png" alt="">
+            </div>
+
+            </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+    <main>
+        <section>
+            <span class="inline">
+                <span>Download UltraEdit for Windows</span>
+
+                &nbsp;&nbsp; <img src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png">
+            </span>
+            <span class="inline2">
+                <span>Download and try UltraEdit before you buy it! This download includes the full Windows version of
+                    the text editor.</span>
+            </span>
+            <div class="badabox">
+                <button class="box">Download Mac or Linux version</button>
+        </section>
+        <section class="second">
+            <div class="download">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2022/11/UE.png" alt="">
+                <span class="larger">Download UltraEdit </span>
+                <span class="small">v2025.0 (released 2025-07-07) | Hotfix information </span>
+            </div>
+
+        </section>
+        <section class="grid">
+                   <div class="item">
+                    <div class="item-lang">English</div>
+                    <button class="btn"><a href="/ue_english.exe">Download 32-bit</a></button>
+                    <button class="btn"><a href="/ue_english.exe">Download 64-bit</a></button> 
+                </div>
+
+        
+        </section>
+    </main>
+</body>
+
+</html>
